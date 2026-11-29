@@ -194,15 +194,15 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | août 2026 | 345 |
 | sept. 2026 | 677 |
 | oct. 2026 | 1 434 |
-| nov. 2026 | 1 495 |
+| nov. 2026 | 1 538 |
 
 </details>
 
-**5 954 commits en douze mois**, dont la plupart dans des dépôts privés :
+**5 997 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 427 | 840 | 28/11/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 878 | 29/11/2026 |
 | [fmenguy.fr](https://fmenguy.fr/) | privé | 512 | 122 | 28/11/2026 |
 | [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 149 | 12 | 20/11/2026 |
 | [Wanda AI Art](https://wanda-aiart.org/) | privé | 122 | 4 | 14/11/2026 |
@@ -217,7 +217,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | [Veille multi-agents](https://github.com/fmenguy/veille-auto-multi-agent) | public | 6 | 2 | 09/11/2026 |
 | [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 3 | 14/11/2026 |
 | [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 1 | 14/11/2026 |
-| 19 autres projets | privés | 2 488 | 504 | 24/11/2026 |
+| 19 autres projets | privés | 2 489 | 497 | 29/11/2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/langages-sombre.svg">
@@ -229,19 +229,19 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 49,6 % |
-| HTML | 19,5 % |
+| JavaScript | 49,8 % |
+| HTML | 19,4 % |
 | Astro | 9,4 % |
 | C# | 7,2 % |
 | TypeScript | 5,2 % |
 | CSS | 3,5 % |
 | Python | 3,4 % |
 | Kotlin | 1,7 % |
-| Autres | 0,5 % |
+| Autres | 0,4 % |
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 28/11/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 29/11/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
