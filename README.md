@@ -194,30 +194,30 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | août 2026 | 345 |
 | sept. 2026 | 677 |
 | oct. 2026 | 1 434 |
-| nov. 2026 | 1 538 |
+| nov. 2026 | 1 583 |
 
 </details>
 
-**5 997 commits en douze mois**, dont la plupart dans des dépôts privés :
+**6 031 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 878 | 29/11/2026 |
-| [fmenguy.fr](https://fmenguy.fr/) | privé | 512 | 122 | 28/11/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 862 | 29/11/2026 |
+| [fmenguy.fr](https://fmenguy.fr/) | privé | 521 | 129 | 30/11/2026 |
 | [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 149 | 12 | 20/11/2026 |
 | [Wanda AI Art](https://wanda-aiart.org/) | privé | 122 | 4 | 14/11/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 2 | 23/11/2026 |
 | [menguygen](https://github.com/fmenguy/menguygen) | public | 41 | 2 | 14/11/2026 |
 | [Cuisine](https://cuisine.fmenguy.fr/) | privé | 34 | 7 | 23/11/2026 |
 | [fmenguy](https://github.com/fmenguy/fmenguy) | public | 14 | 7 | 23/11/2026 |
+| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 12 | 12 | 30/11/2026 |
 | [ClaudeTube](https://github.com/fmenguy/ClaudeTube) | public | 11 | 3 | 09/11/2026 |
-| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 11 | 11 | 22/11/2026 |
 | [Bathyrêve](https://bathyreve.fmenguy.fr/) | privé | 9 | 1 | 09/11/2026 |
 | [Générateur de prompt](https://github.com/fmenguy/prompt) | public | 6 | 5 | 14/11/2026 |
 | [Veille multi-agents](https://github.com/fmenguy/veille-auto-multi-agent) | public | 6 | 2 | 09/11/2026 |
 | [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 3 | 14/11/2026 |
 | [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 1 | 14/11/2026 |
-| 19 autres projets | privés | 2 489 | 497 | 29/11/2026 |
+| 20 autres projets | privés | 2 513 | 505 | 30/11/2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/langages-sombre.svg">
@@ -229,19 +229,19 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 49,8 % |
-| HTML | 19,4 % |
-| Astro | 9,4 % |
-| C# | 7,2 % |
+| JavaScript | 50,1 % |
+| HTML | 19 % |
+| Astro | 9,3 % |
+| C# | 7 % |
 | TypeScript | 5,2 % |
 | CSS | 3,5 % |
 | Python | 3,4 % |
-| Kotlin | 1,7 % |
-| Autres | 0,4 % |
+| Kotlin | 2 % |
+| Autres | 0,5 % |
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 29/11/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 30/11/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
