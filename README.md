@@ -194,16 +194,16 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | sept. 2026 | 677 |
 | oct. 2026 | 1 434 |
 | nov. 2026 | 1 587 |
-| déc. 2026 | 64 |
+| déc. 2026 | 71 |
 
 </details>
 
-**6 020 commits en douze mois**, dont la plupart dans des dépôts privés :
+**6 027 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
 | [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 850 | 29/11/2026 |
-| [fmenguy.fr](https://fmenguy.fr/) | privé | 570 | 150 | 01/12/2026 |
+| [fmenguy.fr](https://fmenguy.fr/) | privé | 577 | 157 | 04/12/2026 |
 | [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 153 | 14 | 03/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 2 | 23/11/2026 |
 | [Wanda AI Art](https://wanda-aiart.org/) | privé | 48 | 4 | 14/11/2026 |
@@ -229,8 +229,8 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 50,2 % |
-| HTML | 18,9 % |
+| JavaScript | 50 % |
+| HTML | 19,2 % |
 | Astro | 9,3 % |
 | C# | 7,2 % |
 | TypeScript | 5,1 % |
@@ -241,7 +241,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 04/12/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 05/12/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
