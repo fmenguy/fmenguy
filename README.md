@@ -193,31 +193,31 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | août 2026 | 345 |
 | sept. 2026 | 677 |
 | oct. 2026 | 1 434 |
-| nov. 2026 | 1 587 |
-| déc. 2026 | 158 |
+| nov. 2026 | 1 614 |
+| déc. 2026 | 179 |
 
 </details>
 
-**6 114 commits en douze mois**, dont la plupart dans des dépôts privés :
+**6 072 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 624 | 29/11/2026 |
-| [fmenguy.fr](https://fmenguy.fr/) | privé | 588 | 135 | 13/12/2026 |
-| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 12 | 12/12/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 565 | 29/11/2026 |
+| [fmenguy.fr](https://fmenguy.fr/) | privé | 593 | 132 | 14/12/2026 |
+| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 11 | 12/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 1 | 23/11/2026 |
-| [Wanda AI Art](https://wanda-aiart.org/) | privé | 53 | 9 | 06/12/2026 |
-| [menguygen](https://github.com/fmenguy/menguygen) | public | 41 | 1 | 14/11/2026 |
+| [Wanda AI Art](https://wanda-aiart.org/) | privé | 53 | 5 | 06/12/2026 |
+| [menguygen](https://github.com/fmenguy/menguygen) | public | 41 | 0 | 14/11/2026 |
 | [Cuisine](https://cuisine.fmenguy.fr/) | privé | 34 | 6 | 23/11/2026 |
-| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 16 | 10 | 07/12/2026 |
-| [fmenguy](https://github.com/fmenguy/fmenguy) | public | 14 | 4 | 23/11/2026 |
+| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 17 | 11 | 13/12/2026 |
+| [fmenguy](https://github.com/fmenguy/fmenguy) | public | 14 | 1 | 23/11/2026 |
 | [ClaudeTube](https://github.com/fmenguy/ClaudeTube) | public | 11 | 0 | 09/11/2026 |
 | [Bathyrêve](https://bathyreve.fmenguy.fr/) | privé | 9 | 0 | 09/11/2026 |
-| [Générateur de prompt](https://github.com/fmenguy/prompt) | public | 6 | 1 | 14/11/2026 |
+| [Générateur de prompt](https://github.com/fmenguy/prompt) | public | 6 | 0 | 14/11/2026 |
 | [Veille multi-agents](https://github.com/fmenguy/veille-auto-multi-agent) | public | 6 | 0 | 09/11/2026 |
-| [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 3 | 14/11/2026 |
-| [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 1 | 14/11/2026 |
-| 19 autres projets | privés | 2 588 | 224 | 13/12/2026 |
+| [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 0 | 14/11/2026 |
+| [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 0 | 14/11/2026 |
+| 19 autres projets | privés | 2 540 | 166 | 14/12/2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/langages-sombre.svg">
@@ -229,19 +229,19 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 49,9 % |
-| HTML | 19,4 % |
-| Astro | 9,4 % |
-| C# | 7,1 % |
-| TypeScript | 5 % |
+| JavaScript | 50,4 % |
+| HTML | 19,9 % |
+| Astro | 9,6 % |
+| C# | 7,2 % |
+| TypeScript | 5,1 % |
 | CSS | 3,5 % |
-| Python | 3,3 % |
-| Kotlin | 2 % |
+| Python | 2,5 % |
+| Kotlin | 1,4 % |
 | Autres | 0,5 % |
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 13/12/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 14/12/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
