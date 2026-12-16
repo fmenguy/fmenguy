@@ -194,22 +194,22 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | sept. 2026 | 677 |
 | oct. 2026 | 1 434 |
 | nov. 2026 | 1 614 |
-| déc. 2026 | 181 |
+| déc. 2026 | 183 |
 
 </details>
 
-**6 074 commits en douze mois**, dont la plupart dans des dépôts privés :
+**6 076 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 546 | 29/11/2026 |
-| [fmenguy.fr](https://fmenguy.fr/) | privé | 595 | 134 | 15/12/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 525 | 29/11/2026 |
+| [fmenguy.fr](https://fmenguy.fr/) | privé | 597 | 136 | 16/12/2026 |
 | [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 11 | 12/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 1 | 23/11/2026 |
 | [Wanda AI Art](https://wanda-aiart.org/) | privé | 53 | 5 | 06/12/2026 |
 | [menguygen](https://github.com/fmenguy/menguygen) | public | 41 | 0 | 14/11/2026 |
-| [Cuisine](https://cuisine.fmenguy.fr/) | privé | 34 | 6 | 23/11/2026 |
-| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 17 | 11 | 13/12/2026 |
+| [Cuisine](https://cuisine.fmenguy.fr/) | privé | 34 | 5 | 23/11/2026 |
+| [mcp-pilotage](https://github.com/fmenguy/mcp-pilotage) | public | 17 | 10 | 13/12/2026 |
 | [fmenguy](https://github.com/fmenguy/fmenguy) | public | 14 | 1 | 23/11/2026 |
 | [ClaudeTube](https://github.com/fmenguy/ClaudeTube) | public | 11 | 0 | 09/11/2026 |
 | [Bathyrêve](https://bathyreve.fmenguy.fr/) | privé | 9 | 0 | 09/11/2026 |
@@ -217,7 +217,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | [Veille multi-agents](https://github.com/fmenguy/veille-auto-multi-agent) | public | 6 | 0 | 09/11/2026 |
 | [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 0 | 14/11/2026 |
 | [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 0 | 14/11/2026 |
-| 19 autres projets | privés | 2 540 | 163 | 14/12/2026 |
+| 19 autres projets | privés | 2 540 | 150 | 14/12/2026 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/langages-sombre.svg">
@@ -229,12 +229,12 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 50,3 % |
+| JavaScript | 50,2 % |
 | HTML | 19,8 % |
-| Astro | 9,6 % |
+| Astro | 9,7 % |
 | C# | 7,2 % |
-| TypeScript | 5,2 % |
-| CSS | 3,5 % |
+| TypeScript | 5,3 % |
+| CSS | 3,6 % |
 | Python | 2,5 % |
 | Kotlin | 1,4 % |
 | Autres | 0,5 % |
