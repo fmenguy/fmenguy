@@ -202,9 +202,9 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 399 | 29/11/2026 |
-| [fmenguy.fr](https://fmenguy.fr/) | privé | 597 | 136 | 16/12/2026 |
-| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 10 | 12/12/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 352 | 29/11/2026 |
+| [fmenguy.fr](https://fmenguy.fr/) | privé | 597 | 126 | 16/12/2026 |
+| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 6 | 12/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 1 | 23/11/2026 |
 | [Wanda AI Art](https://wanda-aiart.org/) | privé | 53 | 5 | 06/12/2026 |
 | [menguygen](https://github.com/fmenguy/menguygen) | public | 41 | 0 | 14/11/2026 |
@@ -241,7 +241,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 20/12/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 21/12/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
