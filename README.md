@@ -202,7 +202,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
-| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 173 | 29/11/2026 |
+| [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 139 | 29/11/2026 |
 | [fmenguy.fr](https://fmenguy.fr/) | privé | 598 | 92 | 23/12/2026 |
 | [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 155 | 6 | 12/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 0 | 23/11/2026 |
@@ -230,7 +230,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | Langage | Part du code |
 |---|---:|
 | JavaScript | 50,1 % |
-| HTML | 19,9 % |
+| HTML | 20 % |
 | Astro | 9,6 % |
 | C# | 7,2 % |
 | TypeScript | 5,3 % |
@@ -241,7 +241,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 25/12/2026.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 26/12/2026.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
