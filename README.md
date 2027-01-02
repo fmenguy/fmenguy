@@ -194,17 +194,17 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | oct. 2026 | 1 434 |
 | nov. 2026 | 1 614 |
 | déc. 2026 | 269 |
-| janv. 2027 | 0 |
+| janv. 2027 | 4 |
 
 </details>
 
-**6 098 commits en douze mois**, dont la plupart dans des dépôts privés :
+**6 102 commits en douze mois**, dont la plupart dans des dépôts privés :
 
 | Projet | Dépôt | Commits (12 mois) | 30 derniers jours | Dernier commit |
 |---|---|---:|---:|---|
 | [Strates](https://strates.fmenguy.fr/) | privé | 2 469 | 0 | 29/11/2026 |
 | [fmenguy.fr](https://fmenguy.fr/) | privé | 614 | 44 | 31/12/2026 |
-| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 156 | 4 | 31/12/2026 |
+| [Arcade FM](https://github.com/fmenguy/jeux-fmenguy) | public | 156 | 3 | 31/12/2026 |
 | [Les Sœurs Elfes](https://elfes.fmenguy.fr/) | privé | 120 | 0 | 23/11/2026 |
 | [Cuisine](https://cuisine.fmenguy.fr/) | privé | 34 | 0 | 23/11/2026 |
 | [menguygen](https://github.com/fmenguy/menguygen) | public | 29 | 0 | 14/11/2026 |
@@ -217,7 +217,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 | [Veille multi-agents](https://github.com/fmenguy/veille-auto-multi-agent) | public | 6 | 0 | 09/11/2026 |
 | [wanda-tagger](https://github.com/fmenguy/wanda-tagger) | public | 3 | 0 | 14/11/2026 |
 | [wanda-convert](https://github.com/fmenguy/wanda-convert) | public | 1 | 0 | 14/11/2026 |
-| 19 autres projets | privés | 2 584 | 131 | 31/12/2026 |
+| 19 autres projets | privés | 2 588 | 135 | 01/01/2027 |
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="stats/langages-sombre.svg">
@@ -229,10 +229,10 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 | Langage | Part du code |
 |---|---:|
-| JavaScript | 49,5 % |
-| HTML | 20,3 % |
+| JavaScript | 49,4 % |
+| HTML | 20,4 % |
 | Astro | 9,5 % |
-| C# | 7,1 % |
+| C# | 7 % |
 | TypeScript | 5,3 % |
 | CSS | 3,6 % |
 | Python | 3 % |
@@ -241,7 +241,7 @@ It all comes together on [fmenguy.fr/ia](https://fmenguy.fr/ia): understand, bui
 
 </details>
 
-<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 01/01/2027.</sub>
+<sub>Calculé chaque jour par [une GitHub Action](.github/workflows/activite.yml) avec un jeton en lecture seule. Dernière mise à jour : 02/01/2027.</sub>
 <!-- ACTIVITE:FIN -->
 
 <picture>
